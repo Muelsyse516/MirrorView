@@ -1,1 +1,1 @@
-"""MirrorView 的核心分析模块。"""
+"""StageLens 的核心分析模块。"""

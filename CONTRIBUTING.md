@@ -1,11 +1,18 @@
 # 四人协作指南
 
-接受私有仓库邀请后，在原项目之外的新目录打开 PowerShell，执行以下命令。
+StageLens（演练智镜）已公开，直接推送到个人分支需要协作者权限。首次下载时，在原项目之外的新目录打开 PowerShell，执行以下命令。
 
 ```powershell
-git clone https://github.com/Muelsyse516/MirrorView.git
-cd MirrorView
+git clone https://github.com/Muelsyse516/StageLens.git
+cd StageLens
 git branch -a
+```
+
+已克隆旧仓库的组员无需重新下载。在原仓库根目录执行以下命令即可更新地址，本地文件夹可以保留原名。
+
+```powershell
+git remote set-url origin https://github.com/Muelsyse516/StageLens.git
+git fetch origin
 ```
 
 ## 选择自己的分支
