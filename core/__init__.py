@@ -1,1 +1,1 @@
-"""StageCoach 的核心分析模块。"""
+"""MirrorView 的核心分析模块。"""

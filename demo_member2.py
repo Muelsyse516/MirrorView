@@ -1,4 +1,4 @@
-"""StageCoach 成员 2 的摄像头与麦克风演示。"""
+"""MirrorView 成员 2 的摄像头与麦克风演示。"""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from pathlib import Path
 import sys
 
 _DEFAULT_MODELS = Path(__file__).resolve().parent / "assets" / "models"
-_WINDOW = "StageCoach - Member 2"
+_WINDOW = "MirrorView - Member 2"
 
 
 def _metric(value: float | None, format_spec: str = ".2f") -> str:
@@ -102,7 +102,7 @@ def run_demo(camera_index: int, model_dir: Path, audio: bool) -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="StageCoach 成员 2 摄像头与语音节奏演示")
+    parser = argparse.ArgumentParser(description="MirrorView 成员 2 摄像头与语音节奏演示")
     parser.add_argument("--camera", type=int, default=0, help="摄像头编号，默认 0")
     parser.add_argument("--audio", action="store_true", help="使用默认麦克风显示语音节奏")
     parser.add_argument("--model-dir", type=Path, default=_DEFAULT_MODELS, help=".task 模型目录，默认 assets/models")

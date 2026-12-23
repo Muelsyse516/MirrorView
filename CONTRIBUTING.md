@@ -3,8 +3,8 @@
 接受私有仓库邀请后，在原项目之外的新目录打开 PowerShell，执行以下命令。
 
 ```powershell
-git clone https://github.com/Muelsyse516/StageCoach.git
-cd StageCoach
+git clone https://github.com/Muelsyse516/MirrorView.git
+cd MirrorView
 git branch -a
 ```
 

@@ -1,4 +1,4 @@
-# StageCoach 成员 2
+# MirrorView 成员 2
 
 肢体与手势指标、语音节奏统计及跨成员可复用的信号防抖。运行环境为 Windows 11、Python 3.14.6 和 MediaPipe Tasks 1.0.1。
 
